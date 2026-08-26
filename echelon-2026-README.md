@@ -8,7 +8,7 @@
 
 ## Overview
 
-Echelon 2026 is an intelligent commodity market analysis system that leverages machine learning to analyze and forecast precious metal price movements, specifically focusing on **Silver vs Gold performance comparison**.
+Echelon 2026 is an intelligent market analysis system that uses machine learning to analyze and forecast gold prices, displaying sentiments and future predictions as well.
 
 Using TensorFlow/Keras deep learning models trained on historical market data, the platform provides:
 - **Real-time price tracking** via yfinance integration
